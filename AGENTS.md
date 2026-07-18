@@ -28,7 +28,7 @@ Durable learning becomes an artifact, not personal memory. Being a guardrail, th
 - `.claude/rules/constraints-rule.md` — pin lib/version/style when writing a prompt/spec.
 - `.claude/rules/fresh-content-rule.md` — inject current docs into a version-sensitive task.
 - `.claude/rules/context-handoff-rule.md` — file-based handoff when switching windows.
-- `.claude/rules/model-strategy-rule.md` — strong model plans, cheap one implements.
+- `.claude/rules/model-strategy-rule.md` — strong model plans, cheap one implements; tier per subagent role; escalation does not fix a spec gap (`needs-spec` vs `needs-stronger-model`).
 - `.claude/rules/subagent-vs-skill-rule.md` — isolate (subagent/fan-out) vs continue (skill/thread) when delegating or parallelizing.
 
 ## Skills
